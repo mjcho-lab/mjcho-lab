@@ -12,7 +12,7 @@ Undergraduate at Seoul National University
 
 ## About
 
-I am an undergraduate student in Computer Science and Engineering at Seoul National University, with a second major in Mathematical Sciences. I am interested in medical artificial intelligence and biomedical informatics, especially how mathematical foundations can support careful evaluation of learning systems for healthcare.
+I am an undergraduate at Seoul National University, majoring in Computer Science and Engineering and pursuing a double major in Mathematical Sciences. I am interested in medical artificial intelligence and biomedical informatics, especially how mathematical foundations can support careful evaluation of learning systems for healthcare.
 
 I am building my research foundations through structured paper reading and reproducible computational experiments.
 
@@ -33,7 +33,7 @@ I am building my research foundations through structured paper reading and repro
 **Seoul National University · 2024–present**
 
 - Computer Science and Engineering, primary major
-- Mathematical Sciences, second major
+- Mathematical Sciences, double major
 
 ## Technical background
 
