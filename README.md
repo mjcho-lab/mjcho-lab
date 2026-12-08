@@ -26,6 +26,7 @@ I am building my research foundations through structured paper reading and repro
 
 | Project | Focus | Stage |
 | --- | --- | --- |
+| [Breast Cancer Probability Calibration](https://github.com/mjcho-lab/breast-cancer-calibration) | Reproducible comparison of model ranking and probability calibration on public data | Baseline experiment complete |
 | [Medical AI Paper Reviews](https://github.com/mjcho-lab/medical-ai-paper-reviews) | Structured reading, evidence tracking, and reproduction planning | Reading framework under development |
 
 ## Education
