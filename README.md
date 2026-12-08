@@ -1,40 +1,46 @@
-# Minjae Cho
+<div align="center">
 
-Undergraduate Student at Seoul National University
+# Minjae Cho
+### Computer Science · Mathematics · Medical AI
+Undergraduate at Seoul National University
+
+[Research reading](https://github.com/mjcho-lab/medical-ai-paper-reviews)
+
+</div>
+
+---
+
+## About
+
+I am an undergraduate student in Computer Science and Engineering at Seoul National University, with a second major in Mathematical Sciences. I am interested in medical artificial intelligence and biomedical informatics, especially how mathematical foundations can support careful evaluation of learning systems for healthcare.
+
+I am building my research foundations through structured paper reading and reproducible computational experiments.
+
+## Research interests
+
+- Medical image analysis and biomedical signal processing
+- Machine learning for biomedical informatics
+- Mathematical foundations, statistical evaluation, and reproducibility
+
+## Research portfolio
+
+| Project | Focus | Stage |
+| --- | --- | --- |
+| [Medical AI Paper Reviews](https://github.com/mjcho-lab/medical-ai-paper-reviews) | Structured reading, evidence tracking, and reproduction planning | Reading framework under development |
 
 ## Education
 
-**Seoul National University (SNU)**  
-2024 – Present
+**Seoul National University · 2024–present**
 
-- Primary Major: Computer Science and Engineering
-- Second Major: Mathematical Sciences
+- Computer Science and Engineering, primary major
+- Mathematical Sciences, second major
 
-## Research Interests
+## Technical background
 
-- Medical Artificial Intelligence
-- Biomedical Informatics
-- Medical Image Analysis
-- Machine Learning and Deep Learning
-- Mathematical Foundations of Machine Learning
+Python · Java · PyTorch · scikit-learn · NumPy · pandas · Matplotlib
 
-## Technical Skills
+Mathematical interests span linear algebra, mathematical analysis, discrete mathematics, probability, statistics, and engineering mathematics.
 
-- Programming Languages: Python, Java
-- Machine Learning & Deep Learning: PyTorch, scikit-learn
-- Data Analysis & Visualization: NumPy, Pandas, Matplotlib
+## Current direction
 
-## Mathematical Background
-
-- Linear Algebra
-- Mathematical Analysis
-- Discrete Mathematics
-- Probability and Statistics
-- Engineering Mathematics
-
-## Current Focus
-
-- Reviewing research papers in medical AI and biomedical informatics
-- Developing reproducible machine learning projects
-- Exploring mathematical foundations of artificial intelligence
-- Building research experience in medical AI
+Develop small, inspectable experiments, document assumptions, and connect implementation choices to the papers that motivate them.
