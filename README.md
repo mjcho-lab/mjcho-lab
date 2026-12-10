@@ -4,8 +4,6 @@
 ### Computer Science · Mathematics · Medical AI
 Undergraduate at Seoul National University
 
-[Research reading](https://github.com/mjcho-lab/medical-ai-paper-reviews)
-
 </div>
 
 ---
@@ -27,7 +25,11 @@ I am building my research foundations through structured paper reading and repro
 | Project | Focus | Stage |
 | --- | --- | --- |
 | [Breast Cancer Probability Calibration](https://github.com/mjcho-lab/breast-cancer-calibration) | Reproducible comparison of model ranking and probability calibration on public data | Baseline experiment complete |
-| [Medical AI Paper Reviews](https://github.com/mjcho-lab/medical-ai-paper-reviews) | Structured reading, evidence tracking, and reproduction planning | Reading framework under development |
+| [ECG Disease Classification & Probability Calibration](https://github.com/mjcho-lab/ecg-disease-classification) | Multi-label 12-lead ECG classification and probability calibration on PTB-XL | Full-cohort experiment complete |
+
+## Paper reviews
+
+Structured reading, evidence tracking, and reproduction planning. The reading framework is under development. [Medical AI Paper Reviews](https://github.com/mjcho-lab/medical-ai-paper-reviews)
 
 ## Education
 
